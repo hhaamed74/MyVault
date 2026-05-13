@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>المصروفات</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">MyVault</div>
+
+        <nav>
+          <a href="../index.html"> الرئيسية </a>
+
+          <a href="expenses.html" class="active"> المصروفات </a>
+
+          <a href="installments.html"> الأقساط </a>
+
+          <a href="passwords.html"> الباسوردات </a>
+
+          <a href="vault.html"> الخزنة </a>
+
+          <a href="settings.html"> الإعدادات </a>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="main">
+        <header class="topbar">
+          <h1>إدارة المصروفات</h1>
+        </header>
+
+        <!-- Add Expense -->
+
+        <section class="box">
+          <h2>إضافة مصروف جديد</h2>
+
+          <div class="form-grid">
+            <input type="text" id="expenseName" placeholder="اسم المصروف" />
+
+            <input type="number" id="expenseAmount" placeholder="المبلغ" />
+
+            <input type="date" id="expenseDate" />
+
+            <button onclick="addExpense()">إضافة</button>
+          </div>
+        </section>
+
+        <!-- Expenses List -->
+        <section class="box">
+          <div class="section-head">
+            <h2>كل المصروفات</h2>
+
+            <select id="sortSelect">
+              <option value="new">الأحدث</option>
+
+              <option value="old">الأقدم</option>
+
+              <option value="high">الأعلى سعرًا</option>
+
+              <option value="low">الأقل سعرًا</option>
+            </select>
+          </div>
+
+          <div id="expensesList"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/expenses.js"></script>
+  </body>
+</html>

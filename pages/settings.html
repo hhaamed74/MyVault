@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>الإعدادات</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">MyVault</div>
+
+        <nav>
+          <a href="../index.html"> الرئيسية </a>
+
+          <a href="expenses.html"> المصروفات </a>
+
+          <a href="installments.html"> الأقساط </a>
+
+          <a href="passwords.html"> الباسوردات </a>
+
+          <a href="vault.html"> الخزنة </a>
+
+          <a href="settings.html" class="active"> الإعدادات </a>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="main">
+        <header class="topbar">
+          <h1>الإعدادات</h1>
+        </header>
+
+        <!-- User Info -->
+
+        <section class="box">
+          <h2>بيانات المستخدم</h2>
+
+          <div class="form-grid">
+            <input type="text" id="userName" placeholder="اسم المستخدم" />
+
+            <input type="number" id="salaryInput" placeholder="الراتب الشهري" />
+
+            <button onclick="saveSettings()">حفظ</button>
+          </div>
+        </section>
+
+        <!-- Theme -->
+
+        <section class="box">
+          <h2>المظهر</h2>
+
+          <div class="theme-buttons">
+            <button onclick="setDarkMode()">الوضع الداكن</button>
+
+            <button onclick="setLightMode()">الوضع الفاتح</button>
+          </div>
+        </section>
+
+        <!-- Backup -->
+
+        <section class="box">
+          <h2>النسخة الاحتياطية</h2>
+
+          <div class="theme-buttons">
+            <button onclick="exportData()">تصدير البيانات</button>
+
+            <input type="file" id="importFile" />
+
+            <button onclick="importData()">استرجاع البيانات</button>
+          </div>
+        </section>
+
+        <!-- Notifications -->
+
+        <section class="box">
+          <h2>الإشعارات</h2>
+
+          <div class="notify-box">
+            <label>
+              <input type="checkbox" id="notifyExpenses" />
+
+              تنبيه عند زيادة المصروفات
+            </label>
+          </div>
+        </section>
+
+        <!-- Stats -->
+
+        <section class="box">
+          <h2>إحصائيات المشروع</h2>
+
+          <div class="cards">
+            <div class="card">
+              <h3>المصروفات</h3>
+
+              <p id="expensesCount">0</p>
+            </div>
+
+            <div class="card">
+              <h3>الأقساط</h3>
+
+              <p id="installmentsCount">0</p>
+            </div>
+
+            <div class="card">
+              <h3>الحسابات</h3>
+
+              <p id="passwordsCount">0</p>
+            </div>
+
+            <div class="card">
+              <h3>المشتريات</h3>
+
+              <p id="vaultCount">0</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Delete -->
+
+        <section class="box">
+          <h2>إدارة البيانات</h2>
+
+          <button class="danger-btn" onclick="clearAllData()">
+            حذف كل البيانات
+          </button>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/settings.js"></script>
+  </body>
+</html>

@@ -1,0 +1,349 @@
+:root {
+  --bg: #050505;
+  --card: #111111;
+  --gold: #d4af37;
+  --goldLight: #f7d774;
+  --text: #ffffff;
+  --border: rgba(212, 175, 55, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Tahoma;
+  min-height: 100vh;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 18rem;
+  background: #0d0d0d;
+  border-left: 0.1rem solid var(--border);
+  padding: 2rem 1rem;
+  position: fixed;
+  height: 100vh;
+}
+
+.logo {
+  color: var(--goldLight);
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  text-align: center;
+  text-shadow: 0 0 1rem rgba(212, 175, 55, 0.5);
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: white;
+  background: #151515;
+  padding: 1rem;
+  border-radius: 1rem;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav .active {
+  background: linear-gradient(to left, var(--gold), var(--goldLight));
+  color: black;
+  font-weight: bold;
+}
+
+/* Main */
+
+.main {
+  flex: 1;
+  margin-right: 18rem;
+  padding: 2rem;
+}
+
+.topbar {
+  margin-bottom: 2rem;
+}
+
+.topbar h1 {
+  font-size: 2rem;
+}
+
+/* Cards */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: var(--card);
+  border: 0.1rem solid var(--border);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 1.5rem rgba(212, 175, 55, 0.1);
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+  color: var(--goldLight);
+}
+
+.card p {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Box */
+
+.box {
+  background: var(--card);
+  border: 0.1rem solid var(--border);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.box h2 {
+  margin-bottom: 1.5rem;
+  color: var(--goldLight);
+}
+
+/* Form */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+}
+
+input {
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 0.1rem solid var(--border);
+  background: #1a1a1a;
+  color: white;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--gold);
+}
+
+button {
+  border: none;
+  border-radius: 1rem;
+  padding: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  background: linear-gradient(to left, var(--gold), var(--goldLight));
+}
+
+/* Expenses */
+
+.expense {
+  background: #1a1a1a;
+  padding: 1rem;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 0.7rem;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  .main {
+    margin-right: 0;
+  }
+
+  .layout {
+    flex-direction: column;
+  }
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+select {
+  background: #1a1a1a;
+  color: white;
+  border: 0.1rem solid rgba(212, 175, 55, 0.2);
+  padding: 1rem;
+  border-radius: 1rem;
+  outline: none;
+  min-width: 14rem;
+}
+
+small {
+  color: #999;
+  margin-top: 0.5rem;
+  display: block;
+}
+
+/* index.html */
+.filter-box {
+  margin-bottom: 1.5rem;
+}
+
+select {
+  background: #1a1a1a;
+  color: white;
+  border: 0.1rem solid rgba(212, 175, 55, 0.2);
+  padding: 1rem;
+  border-radius: 1rem;
+  outline: none;
+}
+/* passwords page */
+.actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  padding: 0.7rem 1rem;
+}
+
+#searchInput {
+  max-width: 18rem;
+}
+
+/* vault page */
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.5rem;
+}
+
+.vault-card {
+  background: var(--card);
+  border: 0.1rem solid var(--border);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 1.5rem rgba(212, 175, 55, 0.1);
+}
+
+.vault-info h3 {
+  margin-bottom: 1rem;
+  color: var(--goldLight);
+}
+
+.vault-info p {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+/* settings page */
+.theme-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.notify-box {
+  margin-top: 1rem;
+}
+
+.notify-box label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.danger-btn {
+  background: crimson !important;
+  color: white;
+}
+
+.light-mode {
+  background: #f2f2f2;
+  color: black;
+}
+
+.light-mode .box,
+.light-mode .card,
+.light-mode .sidebar {
+  background: white;
+  color: black;
+}
+/* footer */
+/* Footer */
+
+.footer {
+  margin-top: 3rem;
+  padding: 2rem;
+  border-top: 0.1rem solid rgba(212, 175, 55, 0.2);
+
+  background: #0d0d0d;
+}
+
+.footer-content {
+  text-align: center;
+}
+
+.footer-content h3 {
+  color: var(--goldLight);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+
+  text-shadow: 0 0 1rem rgba(212, 175, 55, 0.4);
+}
+
+.footer-content p {
+  color: #aaa;
+  margin-bottom: 1rem;
+}
+
+.footer-content small {
+  color: #666;
+}
+
+/* Light Mode */
+
+.light-mode .footer {
+  background: white;
+  border-color: #ddd;
+}

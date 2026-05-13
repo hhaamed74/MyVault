@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MyVault</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">MyVault</div>
+
+        <nav>
+          <a href="index.html" class="active">الرئيسية</a>
+
+          <a href="pages/expenses.html">المصاريف</a>
+
+          <a href="pages/installments.html">الأقساط</a>
+
+          <a href="pages/passwords.html">الباسوردات</a>
+
+          <a href="pages/vault.html">الخزنة</a>
+
+          <a href="pages/settings.html">الإعدادات</a>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="main">
+        <header class="topbar">
+          <h1>لوحة التحكم</h1>
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+          <div class="card">
+            <h3>الراتب الشهري</h3>
+
+            <p id="salaryValue">2500 ريال</p>
+          </div>
+
+          <div class="card">
+            <h3>إجمالي المصروفات</h3>
+
+            <p id="expensesValue">0 ريال</p>
+          </div>
+
+          <div class="card">
+            <h3>المتبقي</h3>
+
+            <p id="remainingValue">2500 ريال</p>
+          </div>
+        </section>
+
+        <!-- Expenses -->
+
+        <section class="box">
+          <h2>آخر المصروفات</h2>
+          <div class="filter-box">
+            <select id="sortSelect">
+              <option value="new">الأحدث</option>
+
+              <option value="old">الأقدم</option>
+
+              <option value="high">الأعلى سعرًا</option>
+
+              <option value="low">الأقل سعرًا</option>
+            </select>
+          </div>
+          <div id="expensesList"></div>
+        </section>
+      </main>
+    </div>
+    <!-- Footer -->
+
+    <footer class="footer">
+      <div class="footer-content">
+        <h3>MyVault</h3>
+
+        <p>إدارة المصروفات • الأقساط • الباسوردات • المشتريات</p>
+
+        <small> © 2026 جميع الحقوق محفوظة </small>
+      </div>
+    </footer>
+    <script src="js/app.js"></script>
+  </body>
+</html>

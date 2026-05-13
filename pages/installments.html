@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>الأقساط</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="logo">MyVault</div>
+
+        <nav>
+          <a href="../index.html"> الرئيسية </a>
+
+          <a href="expenses.html"> المصروفات </a>
+
+          <a href="installments.html" class="active"> الأقساط </a>
+
+          <a href="passwords.html"> الباسوردات </a>
+
+          <a href="vault.html"> الخزنة </a>
+
+          <a href="settings.html"> الإعدادات </a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <h1>إدارة الأقساط</h1>
+        </header>
+
+        <section class="box">
+          <h2>إضافة قسط</h2>
+
+          <div class="form-grid">
+            <input type="text" id="installmentName" placeholder="اسم القسط" />
+
+            <input type="number" id="installmentAmount" placeholder="المبلغ" />
+
+            <input type="date" id="installmentDate" />
+
+            <button onclick="addInstallment()">إضافة</button>
+          </div>
+        </section>
+
+        <section class="box">
+          <h2>كل الأقساط</h2>
+
+          <div id="installmentsList"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/installments.js"></script>
+  </body>
+</html>

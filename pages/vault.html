@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>الخزنة</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">MyVault</div>
+
+        <nav>
+          <a href="../index.html"> الرئيسية </a>
+
+          <a href="expenses.html"> المصروفات </a>
+
+          <a href="installments.html"> الأقساط </a>
+
+          <a href="passwords.html"> الباسوردات </a>
+
+          <a href="vault.html" class="active"> الخزنة </a>
+
+          <a href="settings.html"> الإعدادات </a>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="main">
+        <header class="topbar">
+          <h1>خزنة المشتريات</h1>
+        </header>
+
+        <!-- Add Item -->
+
+        <section class="box">
+          <h2>إضافة مشتريات جديدة</h2>
+
+          <div class="form-grid">
+            <input type="text" id="itemName" placeholder="اسم الحاجة" />
+
+            <input type="number" id="itemPrice" placeholder="السعر" />
+
+            <input type="date" id="itemDate" />
+
+            <input
+              type="text"
+              id="itemCategory"
+              placeholder="النوع - فون / لبس / لابتوب"
+            />
+
+            <input type="file" id="itemImage" accept="image/*" />
+
+            <button onclick="addItem()">إضافة</button>
+          </div>
+        </section>
+
+        <!-- Search -->
+
+        <section class="box">
+          <div class="section-head">
+            <h2>كل المشتريات</h2>
+
+            <input type="text" id="searchInput" placeholder="بحث..." />
+          </div>
+
+          <div class="vault-grid" id="vaultList"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/vault.js"></script>
+  </body>
+</html>
